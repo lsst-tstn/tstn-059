@@ -1,0 +1,23 @@
+[technote]
+id = "TSTN-059"
+series_id = "TSTN"
+canonical_url = "https://tstn-059.lsst.io"
+github_url = "https://github.com/lsst-tstn/tstn-059"
+github_default_branch = "main"
+date_created = 2026-05-11T21:24:56Z
+organization.name = "NSF-DOE Vera C. Rubin Observatory"
+organization.ror = "https://ror.org/048g3cy84"
+license.id = "CC-BY-4.0"
+
+[technote.status]
+state = "draft"
+
+[[technote.authors]]
+name.given = "Tiago"
+name.family = "Ribeiro"
+internal_id = "ribeirot"
+orcid = "https://orcid.org/0000-0002-0138-1365"
+[[technote.authors.affiliations]]
+name = "Vera C. Rubin Observatory Project Office"
+internal_id = "RubinObs"
+address = "Tucson"
